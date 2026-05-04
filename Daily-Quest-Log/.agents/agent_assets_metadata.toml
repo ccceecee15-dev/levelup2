@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "kCN4-0SNYGEiTXiYq6dJs"
+uri = "file://sample_30min_run.tar.gz"
+type = "unspecified"
+title = "sample_30min_run.fit (archive)"
